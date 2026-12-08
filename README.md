@@ -13,4 +13,4 @@ This public portfolio displays my project's research question, a printable publi
 - `demo.html` — explanation of the course demonstration
 - `examples/workforce_demo.py` — runnable fictional-data code
 
-This repository intentionally does not contain the restricted ARISE/CivicPulse survey records, numerical outputs or full data-derived course poster. The detailed course analysis and actual screen recording are submitted separately through the course's private assignments.
+This repository intentionally does not contain the restricted ARISE/CivicPulse survey records, numerical outputs or full data-derived course poster. The full data-derived coursework and recorded presentation are separate, private Canvas deliverables.
