@@ -1,18 +1,16 @@
 # Harmonizing Kansas Local Government Surveys
 
-**Miguel Angel Acosta** · DS 260 · Johnson County Community College
+Miguel Angel Acosta · DS 260 · Johnson County Community College
 
-This is my public ePortfolio for a data harmonization project using the ARISE and CivicPulse Kansas local-government surveys.
+This public portfolio displays my project's research question, a printable public methodology poster, the cleaning and harmonization approach, an illustrative chart, and a runnable Python example using fictional data.
 
-I used Python to review the source questions, prepare the data, align the most comparable workforce responses, and independently check the recoding. I kept emergency-service comparisons exploratory because the surveys measure them differently.
+## Portfolio pages
 
-## Website files
+- `index.html` — overview and links to the portfolio material
+- `poster.html` — printable public research poster
+- `methods.html` — methods, recoding and validation
+- `visualizations.html` — clearly labeled fictional-data visualization and workflow diagram
+- `demo.html` — explanation of the course demonstration
+- `examples/workforce_demo.py` — runnable fictional-data code
 
-- `index.html` — project overview
-- `methods.html` — cleaning, harmonization, and verification approach
-- `poster.html` — public research summary
-- `demo.html` — overview of my project demonstration
-- `style.css` — styling
-- `examples/workforce_demo.py` — fictional-data Python example
-
-The original survey datasets, detailed analytical results, full research poster, and recorded demonstration are provided separately through the authorized course submission rather than published in this public repository.
+This repository intentionally does not contain the restricted ARISE/CivicPulse survey records, numerical outputs or full data-derived course poster. The detailed course analysis and actual screen recording are submitted separately through the course's private assignments.
